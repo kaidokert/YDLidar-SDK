@@ -785,7 +785,7 @@ bool CYdLidar::doProcessSimple(LaserScan &outscan)
       if (count > all_node_count)
       {
         //如果点过多则直接删除多余的点并打印警告
-        warn("[YDLIDAR]: Real point count %lu > fixed point count %d", count, all_node_count);
+        // warn("[YDLIDAR]: Real point count %lu > fixed point count %d", count, all_node_count);  // Silenced - cosmetic warning, trimming still works
       	outscan.points.resize(all_node_count);
       }
       else
